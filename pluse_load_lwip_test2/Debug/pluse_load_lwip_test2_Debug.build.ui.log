@@ -1,0 +1,50 @@
+2026-01-19T14:25:56.160313300255-14:25:56 **** Incremental Build of configuration Debug for project pluse_load_lwip_test2 ****
+000-make all 
+000-make --no-print-directory pre-build
+000-a9-linaro-pre-build-step
+000-' '
+000-make --no-print-directory main-build
+000-'Building file: ../src/main.c'
+000-'Invoking: ARM v7 gcc compiler'
+000-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IF:/Material/case/18_daq967x_wave_fdma/soc_sdk/soc_base/export/soc_base/sw/soc_base/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+000-'Finished building: ../src/main.c'
+000-' '
+000-'Building file: ../src/platform.c'
+000-'Invoking: ARM v7 gcc compiler'
+000-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IF:/Material/case/18_daq967x_wave_fdma/soc_sdk/soc_base/export/soc_base/sw/soc_base/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+000-'Finished building: ../src/platform.c'
+000-' '
+000-'Building file: ../src/platform_mb.c'
+000-'Invoking: ARM v7 gcc compiler'
+000-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform_mb.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IF:/Material/case/18_daq967x_wave_fdma/soc_sdk/soc_base/export/soc_base/sw/soc_base/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform_mb.d" -MT"src/platform_mb.o" -o "src/platform_mb.o" "../src/platform_mb.c"
+000-'Finished building: ../src/platform_mb.c'
+000-' '
+000-'Building file: ../src/platform_zynq.c'
+000-'Invoking: ARM v7 gcc compiler'
+000-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform_zynq.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IF:/Material/case/18_daq967x_wave_fdma/soc_sdk/soc_base/export/soc_base/sw/soc_base/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform_zynq.d" -MT"src/platform_zynq.o" -o "src/platform_zynq.o" "../src/platform_zynq.c"
+000-'Finished building: ../src/platform_zynq.c'
+000-' '
+000-'Building file: ../src/platform_zynqmp.c'
+000-'Invoking: ARM v7 gcc compiler'
+000-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform_zynqmp.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IF:/Material/case/18_daq967x_wave_fdma/soc_sdk/soc_base/export/soc_base/sw/soc_base/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform_zynqmp.d" -MT"src/platform_zynqmp.o" -o "src/platform_zynqmp.o" "../src/platform_zynqmp.c"
+000-'Finished building: ../src/platform_zynqmp.c'
+000-' '
+000-'Building file: ../src/tcp_perf_server.c'
+000-'Invoking: ARM v7 gcc compiler'
+000-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/tcp_perf_server.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IF:/Material/case/18_daq967x_wave_fdma/soc_sdk/soc_base/export/soc_base/sw/soc_base/standalone_domain/bspinclude/include -MMD -MP -MF"src/tcp_perf_server.d" -MT"src/tcp_perf_server.o" -o "src/tcp_perf_server.o" "../src/tcp_perf_server.c"
+000-'Finished building: ../src/tcp_perf_server.c'
+000-' '
+000-'Building target: pluse_load_lwip_test2.elf'
+000-'Invoking: ARM v7 gcc linker'
+000-arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LF:/Material/case/18_daq967x_wave_fdma/soc_sdk/soc_base/export/soc_base/sw/soc_base/standalone_domain/bsplib/lib -o "pluse_load_lwip_test2.elf"  ./src/main.o ./src/platform.o ./src/platform_mb.o ./src/platform_zynq.o ./src/platform_zynqmp.o ./src/tcp_perf_server.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxil,-llwip4,-lgcc,-lc,--end-group
+000-'Finished building target: pluse_load_lwip_test2.elf'
+000-' '
+000-'Invoking: ARM v7 Print Size'
+000-arm-none-eabi-size pluse_load_lwip_test2.elf  |tee "pluse_load_lwip_test2.elf.size"
+000-   text	   data	    bss	    dec	    hex	filename
+000- 131823	   3392	10614848	10750063	 a4086f	pluse_load_lwip_test2.elf
+000-'Finished building: pluse_load_lwip_test2.elf.size'
+000-' '
+00255-
+14:26:00 Build Finished (took 4s.284ms)
+

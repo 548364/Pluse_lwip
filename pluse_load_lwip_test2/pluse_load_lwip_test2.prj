@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="pluse_load_lwip_test2" location="F:/Material/case/18_daq967x_wave_fdma/soc_sdk/pluse_load_lwip_test2" platform="F:/Material/case/18_daq967x_wave_fdma/soc_sdk/soc_base/export/soc_base/soc_base.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="pluse_load_lwip_test2_system" sysConfig="soc_base" runtime="C/C++" cpu="standalone_domain" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="033512e99713b5c1ca7bca398f64617e">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.336248775">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.1698175026" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="lwip_tcp_perf_server" hasBspSettings="true"/>
+</sdkproject:SdkProject>
